@@ -1,0 +1,5 @@
+keys/
+passwords.json
+manifest.json
+medical_package.json
+__pycache__/

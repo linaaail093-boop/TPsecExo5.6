@@ -1,0 +1,4 @@
+FICTITIOUS MEDICAL REPORT (synthetic data)
+Patient ID: TEST-0001
+Diagnosis: Example condition
+Prescription: Example medicine 10 mg, once daily
